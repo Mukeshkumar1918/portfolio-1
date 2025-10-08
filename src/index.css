@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.bg-purple {
+  background-color: darkblue;
+  width: 100%;
+  height: auto;
+}
+/* Zoom on hover */
+.hover-zoom {
+  display: inline-block; /* important for <a> inside flex */
+  transition: transform 0.1s ease;
+}
+
+.hover-zoom:hover {
+  transform: scale(1.1);
+}
+
+.link-fade-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+
+.link-fade-underline:hover::after {
+  width: 100%;
+}
+
+.hover-glow {
+  display: inline-block;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+  color: white; /* default color */
+}
+
+.hover-glow:hover {
+  transform: scale(1.2); 
+  color: rgba(255, 208, 0, 0.776); 
+  box-shadow: 0 0 8px #0dfdfd; 
+}
